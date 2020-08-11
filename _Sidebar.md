@@ -1,0 +1,6 @@
+* [Introduction](https://github.com/seeren-training/JavaScript/wiki/01)
+* [Variables](https://github.com/seeren-training/JavaScript/wiki/02)
+* [Structures](https://github.com/seeren-training/JavaScript/wiki/03)
+* [DOM](https://github.com/seeren-training/JavaScript/wiki/04)
+* [Evènements](https://github.com/seeren-training/JavaScript/wiki/05)
+* [Ajax](https://github.com/seeren-training/JavaScript/wiki/06)
