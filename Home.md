@@ -1,4 +1,4 @@
-# Wiki - PHP
+# Wiki - JavaScript
 
 Ce wiki contient les définitions syntaxiques de thématique du programme
 
